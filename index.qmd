@@ -1,0 +1,47 @@
+---
+title: "Welcome to the **Thapa Lab** home page"
+toc: false
+listing:
+  - id: project-list
+    contents: projects/*/index.qmd
+    type: grid
+    grid-columns: 2
+    sort: "order"
+    max-items: 4
+    fields: [image, title, description]
+    image-height: 220px
+  - id: talk-list
+    contents: talks/*/index.qmd
+    type: table
+    sort: "date desc"
+    max-items: 4
+    fields: [date, title, subtitle]
+    field-display-names:
+      subtitle: "Event"
+---
+
+::: hero
+We study **cover crops and conservation agriculture** in the southeastern United States. Our research quantifies the ecosystem services cover crops provide, including nitrogen credits and cycling, soil water and temperature dynamics, weed suppression, soil carbon sequestration, soil health and crop productivity. We integrate field experiments with modeling and turn the results into decision support tools that give farmers practical insights.
+:::
+
+The lab is part of the [Department of Agricultural Sciences and Engineering](https://www.tnstate.edu) at Tennessee State University in Nashville, Tennessee.
+
+## Projects
+
+Our current work focuses on:
+
+- Nitrogen crediting and adaptive nitrogen management with cover crops
+- How cover crop roots and residues build and stabilize soil organic carbon
+- Decision support tools that put cover crop science in farmers' hands
+
+::: {#project-list}
+:::
+
+[See all projects →](projects/projects.qmd){.see-all}
+
+## Talks, upcoming and recent
+
+::: {#talk-list}
+:::
+
+[See all talks →](talks/talks.qmd){.see-all}

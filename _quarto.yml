@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Thapa Lab"
+  description: "Cover crops and conservation agriculture research at Tennessee State University"
+  favicon: images/logo.png
+  page-navigation: true
+  navbar:
+    logo: images/logo.png
+    logo-alt: "Thapa Lab logo"
+    background: "#2f6b3a"
+    foreground: "#ffffff"
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Team
+        href: team/team.qmd
+      - text: Projects
+        href: projects/projects.qmd
+      - text: Talks
+        href: talks/talks.qmd
+      - text: Teaching
+        href: teaching/teaching.qmd
+      - text: Lab manual
+        href: culture/culture.qmd
+      - text: Protocols
+        href: protocols/protocols.qmd
+    right:
+      # Replace with your GitHub username (or delete these 3 lines)
+      - icon: github
+        href: https://github.com/YOUR-USERNAME
+        aria-label: GitHub
+  page-footer:
+    left: "Thapa Lab · Department of Agricultural Sciences and Engineering · Tennessee State University"
+    right: "Website made with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    smooth-scroll: true

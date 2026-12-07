@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+$primary: #2f6b3a;
+$link-color: #2f6b3a;
+$body-color: #22201d;
+$font-family-sans-serif: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-weight: 700;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap");
+
+.navbar-brand img { max-height: 42px; }
+
+.hero {
+  background: linear-gradient(135deg, #2f6b3a 0%, #24512c 60%, #3b2a1e 100%);
+  color: #fff;
+  border-radius: 14px;
+  padding: 2.5rem 2rem;
+  margin: 1rem 0 2rem;
+}
+.hero h1 { color: #fff; margin-top: 0; }
+.hero p { font-size: 1.15rem; opacity: .93; margin-bottom: 0; }
+.hero a { color: #f0c46a; }
+
+.see-all { font-weight: 600; }
+
+.person { display: flex; gap: 1.5rem; align-items: flex-start; margin-bottom: 2rem; }
+.person > :first-child { flex: 0 0 150px; margin: 0; }
+.person img { width: 150px; height: 150px; max-width: none; border-radius: 50%; object-fit: cover; }
+@media (max-width: 600px) {
+  .person { flex-direction: column; }
+}
